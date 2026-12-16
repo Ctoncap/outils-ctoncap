@@ -353,3 +353,24 @@ input[type="email"]:focus {
     font-size: 1.5rem;
   }
 }
+.rgpd-box {
+  margin: 16px 0 20px;
+}
+
+.rgpd-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.rgpd-label input[type="checkbox"] {
+  margin-top: 3px;
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  accent-color: #d96b00;
+  cursor: pointer;
+}
