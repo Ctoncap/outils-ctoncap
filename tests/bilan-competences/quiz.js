@@ -27,7 +27,7 @@ const QUIZ_CONFIG = {
     "Le dimanche soir, à l'idée de reprendre le travail, vous ressentez une appréhension ou une baisse d'enthousiasme.",
     "Vous avez le sentiment de fonctionner en pilote automatique dans votre poste, sans retrouver le même intérêt qu'avant.",
     "Vous ne vous reconnaissez plus complètement dans les valeurs, les décisions ou la culture de votre organisation.",
-    "Votre environnement de travail, votre management ou vos relations professionnelles contribuent à votre insatisfaction.",
+    "Votre environnement de travail, le management ou vos relations professionnelles contribuent à votre insatisfaction.",
     "Vous avez le sentiment de donner beaucoup professionnellement, parfois au détriment de votre équilibre personnel.",
     "Vos missions actuelles ne vous stimulent plus suffisamment ou ne vous permettent plus d'apprendre.",
     "Vous avez l'impression de ne pas utiliser pleinement vos compétences ou votre potentiel.",
