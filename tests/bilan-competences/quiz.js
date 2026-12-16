@@ -60,7 +60,7 @@ const QUIZ_CONFIG = {
       min: 13,
       max: 24,
       name: "Questionnement émergent",
-      orientation: "Clarifier ses envies",
+      orientation: "Clarifier vos envies",
       summary:
         "Votre score traduit des premiers signaux de questionnement : une légère lassitude, un besoin de sens ou l'envie de faire le point sur ce qui compte vraiment pour vous.",
       nuance:
@@ -74,7 +74,7 @@ const QUIZ_CONFIG = {
       min: 25,
       max: 34,
       name: "Besoin de changement",
-      orientation: "Explorer ses possibilités",
+      orientation: "Explorer vos possibilités",
       summary:
         "Votre score indique un besoin d'évolution plus présent : l'écart entre votre situation actuelle, vos aspirations ou votre équilibre de vie se fait sentir plus nettement.",
       nuance:
