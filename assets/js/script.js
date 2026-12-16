@@ -35,6 +35,14 @@ document.addEventListener("DOMContentLoaded", () => {
             <input type="email" id="email" name="email" required placeholder="exemple@domaine.fr" value="${escapeHtml(userInfo.email)}" />
           </div>
         </div>
+        <div class="rgpd-box">
+  <label class="rgpd-label" for="rgpd-consent">
+    <input type="checkbox" id="rgpd-consent" name="rgpdConsent" required />
+    <span>
+      J'accepte que <strong>CtonCap</strong> collecte et traite mes données personnelles (prénom, nom, adresse e-mail, réponses au test et choix de recontact) afin d'afficher mon résultat, enregistrer ma participation et, si je le souhaite, me recontacter dans le cadre de ma démarche d'évolution professionnelle, conformément à la politique de confidentialité RGPD de CtonCap. *
+    </span>
+  </label>
+</div>
         <div style="margin-top: 22px;">
           <button type="submit" class="btn btn-primary">Commencer le test</button>
         </div>
@@ -50,6 +58,12 @@ document.addEventListener("DOMContentLoaded", () => {
         nom: document.getElementById("nom").value.trim(),
         email: document.getElementById("email").value.trim()
       };
+      const rgpdInput = document.getElementById("rgpd-consent");
+if (!rgpdInput || !rgpdInput.checked) {
+  alert("Merci de cocher la case d'acceptation RGPD pour démarrer le test.");
+  if (rgpdInput) rgpdInput.focus();
+  return;
+}
       if (!userInfo.prenom || !userInfo.nom || !userInfo.email) return;
       currentIndex = 0;
       renderQuestion();
